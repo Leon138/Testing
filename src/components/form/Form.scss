@@ -1,0 +1,93 @@
+.form {
+  text-align: center;
+
+  &__container {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+
+    @media (max-width: 1200px) {
+      margin-bottom: 7vh;
+    }
+
+    @media (max-width: 992px) {
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+  }
+
+  &__progress-container {
+    display: flex;
+    align-items: center;
+    height: 63px;
+    margin-bottom: 40px;
+
+    @media (max-width: 1200px) {
+      flex-direction: column;
+      justify-content: center;
+      margin-bottom: 12vh;
+    }
+
+    @media (max-width: 992px) {
+      flex-direction: column;
+      margin-bottom: 16vh
+    }
+  }
+
+  &__button {
+    width: 98%;
+    max-width: 370px;
+    height: 48px;
+    border-radius: 4px;
+    border: 1px solid #FFFFFF;
+    background-color: #3E9CDC;
+    text-transform: uppercase;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    color:#FFFFFF
+  }
+}
+
+.attach-file {
+  width: 98%;
+  max-width: 370px;
+  height: 48px;
+
+  &__input{
+    position: relative;
+    display: flex;
+    align-items: center;
+    background-repeat: no-repeat;
+    background-position: left 10px center;
+  
+  }
+
+  &__text {
+   width: 100%;
+   cursor: pointer;
+   font-size: 15px;
+   border-radius: 4px;
+   text-transform: uppercase;
+   background-color: rgb(255, 255, 255);
+   padding: 14px 0px;
+   border: 2px solid #3E9CDC;
+   transition: background-color 0.2s;
+   color: black;
+
+   &::before {
+    content: url('../../../public/assets/img/attachfile.png');
+    margin-right: 10px;
+    vertical-align: middle;
+   }
+
+   &:hover{
+     transition: border 0.4s;
+   }
+   
+  }
+}
+
+.attach-file input[type=file]:disabled + span {
+	background-color: #eee;
+}
